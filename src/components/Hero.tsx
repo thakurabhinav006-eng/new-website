@@ -13,19 +13,19 @@ export function Hero() {
             {/* Animated Glow Orbs */}
             <motion.div
                 animate={{
-                    scale: [1, 1.2, 1],
-                    opacity: [0.3, 0.5, 0.3],
+                    scale: [1, 1.5, 1],
+                    opacity: [0.4, 0.7, 0.4],
                 }}
-                transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/30 rounded-full blur-[128px]"
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/40 rounded-full blur-[100px]"
             />
             <motion.div
                 animate={{
-                    scale: [1, 1.3, 1],
-                    opacity: [0.3, 0.5, 0.3],
+                    scale: [1, 1.6, 1],
+                    opacity: [0.4, 0.7, 0.4],
                 }}
-                transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-600/30 rounded-full blur-[128px]"
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+                className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-600/40 rounded-full blur-[100px]"
             />
 
             <div className="container mx-auto px-6 relative z-10 text-center">

@@ -43,7 +43,8 @@ export function Products() {
                             whileHover={{ y: -5 }}
                             className="group h-72 rounded-3xl bg-neutral-900 border border-white/5 p-8 flex flex-col justify-between hover:border-cyan-500/50 hover:bg-neutral-800 transition-all duration-300 shadow-xl relative overflow-hidden"
                         >
-                            <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 rounded-bl-[100px] transition-transform duration-500 group-hover:scale-150" />
+                            <div className="absolute top-0 right-0 w-full h-32 bg-gradient-to-b from-white/10 to-transparent opacity-50 transition-transform duration-500 group-hover:scale-105" />
+                            <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/20 rounded-bl-full transition-all duration-500 group-hover:scale-150 group-hover:bg-cyan-500/30" />
 
                             <div className="flex justify-between items-start relative z-10">
                                 <span className="text-xs font-mono text-cyan-300 bg-cyan-900/20 border border-cyan-800/50 px-3 py-1.5 rounded-full">
